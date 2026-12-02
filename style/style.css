@@ -650,6 +650,12 @@ th.sorted-desc::after {
   height: calc(200px - 0.6em);
 }
 
+.w1kz05 {
+  width: calc(1000px - 0.5em);
+  height: calc(500px - 0.5em);
+  zoom: 0.5;
+}
+
 .x.grid path,
 .x.grid line {
   stroke: #CCC;

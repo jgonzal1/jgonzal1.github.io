@@ -1,5 +1,6 @@
 *.db
 *.ignore.*
+*.min.*
 *.tsv
 *.xcf
 **/.DS_Store

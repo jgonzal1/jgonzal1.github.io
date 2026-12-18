@@ -117,6 +117,44 @@ function getEnglishContents() {
 <tr>
     <td class="bold-right t0"><br>AETY</td>
     <td class="w70">
+      <p>Client: DSV @ Copenhagen, Denmark, EU</p>
+      <p>25-03 - 26-11 / B2B full-time</p>
+      <p>Project: Workstream B: Schenker acquisition Solution Architect, and co-
+      Lead Solution Architect for Contract Logistics IT</p>
+      <p>Role: Lead Solution Architect and Solution Architect</p>
+      <p>Main tasks: Solution Architect and eventually Lead Solution Architect
+      for Contract Logistics IT (former Solutions IT) responsible for:</p>
+
+      <ol>
+      <li>Crafting Solution Design Documents from scratch for Schenker
+      acquisition applications for Contract Logistics IT scope</li>
+
+      <li>Updating SDDs from the old templates to the 3.1.1 and 4.0.1 templates
+      with several custom made automations and quality standards</li>
+
+      <li>Making sure there are readable, structured and synchronized Visio
+      documents that accurately depict relevant connections in scope</li>
+
+      <li>Making sure all documents comply with the latest approved DSV IT
+      Standards, with special mention to the Network Zones, IT Environments, and
+      relevant Authentication and Authorization standards, among others less
+      likely to be compromised.
+
+      <li>Assist Solution Owners on raising Risks and Deviations to get them
+      approved for SDD submission.</li>
+
+      <li>Performing Lead Solution Architect peer reviews, imports to Horizzon,
+      and submission for the Solution Design Forum.</li>
+
+      <li>Tracking and pushing through most applications from Contract Logistics
+      IT (50+) ensuring the highest submission rate for the department while I
+      had the tenure</li>
+
+      <li>As an enthusiast former software developer, I was co-author and
+      beta-tester for Microsoft Copilot and AI-based agents that are most likely
+      already live in DSV during this month.</li>
+      </ol>
+
       <p>Client: AETY Aps @ Copenhagen, Denmark, EU</p>
       <p>21-11 - 24-11 / Part-time</p>
       <p>Roles: Full-stack developer, data engineer, and AWS/JSM/Power BI/monday.com technical consultant.

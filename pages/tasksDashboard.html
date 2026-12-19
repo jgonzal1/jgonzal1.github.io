@@ -9,9 +9,9 @@
   <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js">
     globalThis.React = React;
   </script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js">
-    globalThis.ReactDOM = ReactDOM;
-  </script>
+  <script crossorigin src=
+    "https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+  >globalThis.ReactDOM = ReactDOM;</script>
   <script src="../libs/d3.v7.js">
     globalThis.d3 = d3;
   </script>
@@ -23,11 +23,15 @@
     $(() => { $(".resizable").resizable() });
   </script>
   <script src="private/credentials.js"></script>
-  <script type="text/javascript">window.PlotlyConfig={MathJaxConfig:'local'};</script>
+  <script type="text/javascript">
+    window.PlotlyConfig={MathJaxConfig:'local'};
+  </script>
   <script src="../libs/plotly-4.3.1.min.js"></script>
   <script src="../data/js/plotly_template.js"></script>
   <script src="../data/js/261126_market_vs_cost_scatters.ignore.js"></script>
-  <!--<script src="../data/3💰investments/21Q2-26Q2-portfolio_tickers_close_prices.json"></script>-->
+  <!--<script src=
+    "../data/3💰investments/21Q2-26Q2-portfolio_tickers_close_prices.json"
+  ></script>-->
   <script>
     function hideMap() {
       console.log("Hiding map");
@@ -39,17 +43,14 @@
       const varNameResult = varTmp === href ? href :
         varTmp.substring(0, varTmp.search("&") === -1 ? varTmp.length :
           varTmp.search("&"));
-      if (!varNameResult.length || varNameResult.substring(0,8) === "file:///") {
+      if (!varNameResult.length || varNameResult.substring(0,8)==="file:///") {
         console.info(`At least ${varName} was missing via href`);
         return false;
       }
       return varNameResult;
     }
     function handleCredentials() {
-      const credentials_list = [
-        "birthday",
-        "monday_key"
-      ];
+      const credentials_list = ["birthday", "monday_key"];
       const loaded_credentials = credentials_list.map(credential => {
         if (!window[credential] || !window[credential].length) {
           /*console.error(
@@ -84,27 +85,33 @@
     handleCredentials();
   </script>
   <!--
-  <script src="https://cesium.com/downloads/cesiumjs/releases/1.103/Build/Cesium/Cesium.js"></script>
-  <link href="../style/cesium-widgets-1.103.css" rel="stylesheet">
+  <script src=
+  "https://cesium.com/downloads/cesiumjs/releases/1.103/Build/Cesium/Cesium.js"
+  ></script><link href="../style/cesium-widgets-1.103.css" rel="stylesheet">
   -->
   <link href="../style/style.css" rel="stylesheet">
-  <link rel="shortcut icon" type="image/x-icon" href="../public/real-estate-investing-management.ico">
+  <link rel="shortcut icon" type="image/x-icon"
+    href="../public/real-estate-investing-management.ico"
+  >
 </head>
 
 <body class="flex-container-2 font-size-08-rem hw-100p-2em pt-05em">
   <!--<div class="sidebar">Sidebar</div>-->
   <div id="main" class="flex-container-2 b-1-s-grey">
     <div id="taskManager" class="d-ib hw-800-1000 pt-05em"></div>
-    <div id="portfolioPlaceholder" class="bordered d-ib flex-container-2 fc2-parent hw-800-600">
-      <!--<button style="position: absolute; top: 10px; right: 10px;"
-        onclick="invertImgs()">
-        Invert colors
-      </button>
+    <div id="portfolioPlaceholder" class=
+      "bordered d-ib flex-container-2 fc2-parent hw-800-600"
+    >
+      <!--<button
+        style="position:absolute;top:10px;right:10px;" onclick="invertImgs()"
+      >Invert colors</button>
       flex: 2
       -->
-      <div id="6f065ed3-d534-4b47-becc-c5f2aaa3974e" class="plotly-graph-div" style="height:288px; width:600px;" scrolling="no"></div>
+      <div id="6f065ed3-d534-4b47-becc-c5f2aaa3974e" class="plotly-graph-div"
+        style="height:288px; width:600px;" scrolling="no"></div>
       <script type="text/javascript">
-        window.PLOTLYENV = window.PLOTLYENV || {}; if (document.getElementById("6f065ed3-d534-4b47-becc-c5f2aaa3974e")) {
+        window.PLOTLYENV = window.PLOTLYENV || {};
+        if (document.getElementById("6f065ed3-d534-4b47-becc-c5f2aaa3974e")) {
           Plotly.newPlot(
             "6f065ed3-d534-4b47-becc-c5f2aaa3974e",
             market_vs_cost_scatters,
@@ -300,26 +307,33 @@
           )
         };
       </script>
-      <iframe class="w1kz05" scrolling="no" src="../public/261130_twrr_all_interactive.ignore.html"></iframe>      
-      <iframe class="w1kz05" scrolling="no" src="../public/261126_twrr_interactive.ignore.html"></iframe>
+      <iframe class="w1kz05" scrolling="no"
+        src="../public/261130_twrr_all_interactive.ignore.html"></iframe>      
+      <iframe class="w1kz05" scrolling="no"
+        src="../public/261126_twrr_interactive.ignore.html"></iframe>
       <div class="wh-300-200" id="passIncTwrors">
-        <img src="../public/3💰_261126_diffs_growth_by_isin.ignore.png" alt="TWRoR passive income">
+        <img src="../public/3💰_261126_diffs_growth_by_isin.ignore.png"
+          alt="TWRoR passive income">
       </div>
       <div class="wh-300-200" id="meanExpByCatMo">
-        <img src="../public/3💰_261030_expenses_by_category.ignore.png" alt="Mean expenses by category">
+        <img src="../public/3💰_261030_expenses_by_category.ignore.png"
+          alt="Mean expenses by category">
       </div>      
       <div class="wh-300-200" id="assetsOverTime">
-        <img src="../public/3💰_270630_assets.ignore.png" alt="Assets over time">
+        <img src="../public/3💰_270630_assets.ignore.png"
+          alt="Assets over time">
       </div>      
       <div class="wh-300-200" id="assetsLastMoPie">
-        <img src="../public/3💰_261031_assets_last_month.ignore.png" alt="Assets last month">
+        <img src="../public/3💰_261031_assets_last_month.ignore.png"
+          alt="Assets last month">
       </div>
     </div>
     <div id="monto" class=
       "font-size-07-rem grid-container-2 hw-160"
     >
       <div>
-        <div class="bordered" style="color:#b5bd68">Assets<span id="dailyGrowth"></span>:
+        <div class="bordered" style="color:#b5bd68">
+          Assets<span id="dailyGrowth"></span>:
           <span id="amountEur">___.___,__ €</span>&nbsp;
           <!--<br><span id="amountDkk">_.___.___,__ DKK</span>&nbsp;<br>-->
         </div>
@@ -342,20 +356,26 @@
       </div>
       <div class="bordered" style="display:none">
         Next milestone:<br>
-        &nbsp;<small>&nbsp;</small><input id="amntEurMs" type="number" value="1750" style="width:6em"
-          onchange="handleMilestoneAmount(this.value)" class="bordered"></input><br>
+        &nbsp;<small>&nbsp;</small>
+        <input id="amntEurMs" type="number" value="1750" style="width:6em"
+          onchange="handleMilestoneAmount(this.value)" class="bordered"></input>
+          <br>
         <span class="after-input"><span id="dateEurMs"></span><br>
-          in <span id="yearsMs"></span> y, at <span id="yearsSelfMs"></span> yo,<br>
-          equals <span id="adjustedAmount"></span>&nbsp;</span>
+          in <span id="yearsMs"></span> y, at <span id="yearsSelfMs"></span> yo,
+          <br>equals <span id="adjustedAmount"></span>&nbsp;</span>
       </div>
     </div>
     <!-- tasks by category and day unneeded placeholder and calendar
     <div id="tasksByCategoryAndDay"></div>
-    <div id="calendar" style="width:min(99vw, 648px); height:min(calc(100% - 1.5em), 800px); position:relative;">
-      <iframe id="calendarIframe" class="zoom-out-iframe" style="margin-top: 1em"></iframe>
+    <div id="calendar" style=
+      "width:min(99vw,648px); height:min(calc(100%-1.5em),800px); position:relative;"
+    >
+      <iframe id="calendarIframe" class="zoom-out-iframe"
+        style="margin-top:1em"></iframe>
     </div>-->
   </div>
-  <div id="popUpDiv" class="pa" style="width: 2.6em; height: 1.2em; right: 5em; top: 0.8em;"></div>
+  <div id="popUpDiv" class="pa" style=
+    "width: 2.6em; height: 1.2em; right: 5em; top: 0.8em;"></div>
   <script> // Calendar iframe
     const calendarSrc = `https://calendar.google.com/calendar/embed?
 				bgcolor=%23000000
@@ -373,11 +393,16 @@
     }
     /*setTimeout(() => {
       // Hide calendar hours before 6 AM
-      console.log("yAxis", document.getElementsByClassName("tg-times-pri")[0]);
-      const yAxisHours = Array.from(document.getElementsByClassName("tg-times-pri")[0].children)
-        .filter((v, i) => (i <= 6 && i >= 22)).map(v => v.style.display = "none");
-      const cellHours = Array.from(document.getElementsByClassName("tg-hourmarkers")[0].children)
-        .filter((v, i) => (i <= 6 && i >= 22)).map(v => v.style.display = "none");
+      console.log
+        ("yAxis", document.getElementsByClassName("tg-times-pri")[0]);
+      const yAxisHours = Array.from
+        (document.getElementsByClassName("tg-times-pri")[0].children)
+        .filter((v, i) => (i <= 6 && i >= 22))
+        .map(v => v.style.display = "none");
+      const cellHours = Array.from(document.getElementsByClassName
+        ("tg-hourmarkers")[0].children)
+        .filter((v, i) => (i <= 6 && i >= 22))
+        .map(v => v.style.display = "none");
     }, 3000);*/
   </script>
   <script src="../assets/tasksManager.js"></script>
@@ -403,8 +428,10 @@
     const interval = 1000;
     const dateMilestone1Dom = document.getElementById("dateMilestone1");
     const dateMilestone2Dom = document.getElementById("dateMilestone2");
-    const amountEurDomObj = document.getElementById("amountEur"); // as HTMLSpanElement;
-    const amountEurPasDom = document.getElementById("amountEurPas"); // as HTMLSpanElement;
+    // as HTMLSpanElement x2 v;
+    const amountEurDomObj = document.getElementById("amountEur"); 
+    const amountEurPasDom = document.getElementById("amountEurPas");
+
     const dailyGrowthDom = document.getElementById("dailyGrowth");
     setInterval(
       () => {

@@ -9,7 +9,7 @@ if (document.getElementById("marketVsCost")) {
             "hovermode": "closest",
             "width": 600,
             "margin": {
-            "b": 31, "l": 48, "pad": 0, "r": 38, "t": 34
+                "b": 31, "l": 48, "pad": 0, "r": 38, "t": 34
             },
             "template": plotly_template,
             "xaxis": {
@@ -77,7 +77,7 @@ if (document.getElementById("marketVsCost")) {
             "shapes": [
             {
                 "line": {
-                "color": "rgba (220, 225, 162, 1)",
+                "color": "rgba(220, 225, 162, 1)",
                 "dash": "solid",
                 "width": 1.5
                 },
@@ -91,7 +91,7 @@ if (document.getElementById("marketVsCost")) {
             },
             {
                 "line": {
-                "color": "rgba (220, 225, 162, 1)",
+                "color": "rgba(220, 225, 162, 1)",
                 "dash": "dash",
                 "width": 1.5
                 },
@@ -105,7 +105,7 @@ if (document.getElementById("marketVsCost")) {
             },
             {
                 "line": {
-                "color": "rgba (211, 216, 136, 1)",
+                "color": "rgba(211, 216, 136, 1)",
                 "dash": "dash",
                 "width": 1.5
                 },
@@ -119,7 +119,7 @@ if (document.getElementById("marketVsCost")) {
             },
             {
                 "line": {
-                "color": "rgba (175, 218, 152, 1)",
+                "color": "rgba(175, 218, 152, 1)",
                 "dash": "dash",
                 "width": 1.5
                 },

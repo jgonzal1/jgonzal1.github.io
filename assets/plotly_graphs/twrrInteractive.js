@@ -121,7 +121,9 @@ if (document.getElementById("twrrFinInv")) {
             "showlegend": false,
             "font": { "color": "white" },
             "legend": { "font": { "color": "white", "size": 15 } },
-            "title": { "text": "Time-weighted RoR fin. invs. portfolio" },
+            "title": { "text":
+                "Time-weighted RoR fin. invs. portfolio (until 261126)"
+            },
             "plot_bgcolor": "black",
             "paper_bgcolor": "black"
         },

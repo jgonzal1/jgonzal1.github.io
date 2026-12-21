@@ -148,7 +148,9 @@ if (document.getElementById("twrrAllInvs")) {
             "showlegend": false,
             "font": { "color": "white" },
             "legend": { "font": { "size": 15, "color": "white" } },
-            "title": { "text": "Time-weighted rate of return ALL investments" },
+            "title": { "text":
+                "Time-weighted rate of return ALL investments (until 261130)"
+            },
             "plot_bgcolor": "black",
             "paper_bgcolor": "black"
         },

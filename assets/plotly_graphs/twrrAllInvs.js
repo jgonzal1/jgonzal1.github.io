@@ -11,6 +11,7 @@ if (document.getElementById("twrrAllInvs")) {
             "margin": {
                 "b": 31, "l": 48, "pad": 0, "r": 38, "t": 34
             },
+            "tickangle": 45,
             "template": plotly_template,
             "xaxis": {
                 "anchor": "y",
@@ -53,7 +54,7 @@ if (document.getElementById("twrrAllInvs")) {
                 "2026-11-05T00:00:00.000000000",
                 "2026-11-26T00:00:00.000000000"
                 ],
-                "tickformat": "%y%m%d",
+                "tickformat": "%y%m%d(%a)",
                 "gridcolor": "rgba(255,255,255,0.5)"
             },
             "yaxis": {

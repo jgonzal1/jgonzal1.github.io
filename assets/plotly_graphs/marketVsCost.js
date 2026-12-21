@@ -55,136 +55,136 @@ if (document.getElementById("marketVsCost")) {
             "gridcolor": "rgba(255,255,255,0.5)"
             },
             "yaxis": {
-            "anchor": "x",
-            "domain": [0.0, 1.0],
-            "dtick": 10000.0,
-            "mirror": "ticks",
-            "range": [0.0, 124474.90000000001],
-            "showgrid": true,
-            "showline": true,
-            "side": "left",
-            "tick0": 0.0,
-            "tickfont": { "size": 10.0 },
-            "ticks": "inside",
-            "type": "linear",
-            "zeroline": false,
-            "title": {
-                "text": "Market value (\u20ac)",
-                "font": { "color": "#000000", "size": 10.0 }
-            },
-            "gridcolor": "rgba(255,255,255,0.5)"
+                "anchor": "x",
+                "domain": [0.0, 1.0],
+                "dtick": 10000.0,
+                "mirror": "ticks",
+                "range": [0.0, 124474.90],
+                "showgrid": true,
+                "showline": true,
+                "side": "left",
+                "tick0": 0.0,
+                "tickfont": { "size": 10.0 },
+                "ticks": "inside",
+                "type": "linear",
+                "zeroline": false,
+                "title": {
+                    "text": "Market value (\u20ac)",
+                    "font": { "color": "#000000", "size": 10.0 }
+                },
+                "gridcolor": "rgba(255,255,255,0.5)"
             },
             "shapes": [
-            {
-                "line": {
-                "color": "rgba(220, 225, 162, 1)",
-                "dash": "solid",
-                "width": 1.5
+                {
+                    "line": {
+                    "color": "rgba(220, 225, 162, 1)",
+                    "dash": "solid",
+                    "width": 1.5
+                    },
+                    "type": "line",
+                    "x0": 0.50,
+                    "x1": 0.53,
+                    "xref": "paper",
+                    "y0": 0.24,
+                    "y1": 0.24,
+                    "yref": "paper"
                 },
-                "type": "line",
-                "x0": 0.50,
-                "x1": 0.53,
-                "xref": "paper",
-                "y0": 0.24,
-                "y1": 0.24,
-                "yref": "paper"
-            },
-            {
-                "line": {
-                "color": "rgba(220, 225, 162, 1)",
-                "dash": "dash",
-                "width": 1.5
+                {
+                    "line": {
+                    "color": "rgba(220, 225, 162, 1)",
+                    "dash": "dash",
+                    "width": 1.5
+                    },
+                    "type": "line",
+                    "x0": 0.50,
+                    "x1": 0.53,
+                    "xref": "paper",
+                    "y0": 0.18,
+                    "y1": 0.18,
+                    "yref": "paper"
                 },
-                "type": "line",
-                "x0": 0.50,
-                "x1": 0.53,
-                "xref": "paper",
-                "y0": 0.18,
-                "y1": 0.18,
-                "yref": "paper"
-            },
-            {
-                "line": {
-                "color": "rgba(211, 216, 136, 1)",
-                "dash": "dash",
-                "width": 1.5
+                {
+                    "line": {
+                    "color": "rgba(211, 216, 136, 1)",
+                    "dash": "dash",
+                    "width": 1.5
+                    },
+                    "type": "line",
+                    "x0": 0.50,
+                    "x1": 0.53,
+                    "xref": "paper",
+                    "y0": 0.13,
+                    "y1": 0.13,
+                    "yref": "paper"
                 },
-                "type": "line",
-                "x0": 0.50,
-                "x1": 0.53,
-                "xref": "paper",
-                "y0": 0.13,
-                "y1": 0.13,
-                "yref": "paper"
-            },
-            {
-                "line": {
-                "color": "rgba(175, 218, 152, 1)",
-                "dash": "dash",
-                "width": 1.5
-                },
-                "type": "line",
-                "x0": 0.50,
-                "x1": 0.53,
-                "xref": "paper",
-                "y0": 0.07,
-                "y1": 0.07,
-                "yref": "paper"
-            }
+                {
+                    "line": {
+                    "color": "rgba(175, 218, 152, 1)",
+                    "dash": "dash",
+                    "width": 1.5
+                    },
+                    "type": "line",
+                    "x0": 0.50,
+                    "x1": 0.53,
+                    "xref": "paper",
+                    "y0": 0.07,
+                    "y1": 0.07,
+                    "yref": "paper"
+                }
             ],
             "annotations": [
-            {
-                "align": "left",
-                "font": { "color": "white", "size": 10.0 },
-                "opacity": 1,
-                "showarrow": false,
-                "text": "market",
-                "x": 0.58,
-                "xanchor": "left",
-                "xref": "paper",
-                "y": 0.21,
-                "yanchor": "bottom",
-                "yref": "paper"
-            },
-            {
-                "align": "left",
-                "font": { "color": "white", "size": 10.0 },
-                "opacity": 1,
-                "showarrow": false,
-                "text": "regr_market",
-                "x": 0.58,
-                "xanchor": "left",
-                "xref": "paper",
-                "y": 0.15,
-                "yanchor": "bottom",
-                "yref": "paper"
-            },
-            {
-                "align": "left",
-                "font": { "color": "white", "size": 10.0 },
-                "opacity": 1,
-                "showarrow": false,
-                "text": "log_regr_market",
-                "x": 0.58,
-                "xanchor": "left",
-                "xref": "paper",
-                "y": 0.10,
-                "yanchor": "bottom",
-                "yref": "paper"
-            },
-            {
-                "align": "left",
-                "font": { "color": "white", "size": 10.0 },
-                "opacity": 1,
-                "showarrow": false,
-                "text": "k=0.025, asynth=113159.0",
-                "x": 0.58,
-                "xanchor": "left",
-                "xref": "paper",
-                "y": 0.04,
-                "yanchor": "bottom",
-                "yref": "paper"
-            }
+                {
+                    "align": "left",
+                    "font": { "color": "white", "size": 10.0 },
+                    "opacity": 1,
+                    "showarrow": false,
+                    "text": "market",
+                    "x": 0.58,
+                    "xanchor": "left",
+                    "xref": "paper",
+                    "y": 0.21,
+                    "yanchor": "bottom",
+                    "yref": "paper"
+                },
+                {
+                    "align": "left",
+                    "font": { "color": "white", "size": 10.0 },
+                    "opacity": 1,
+                    "showarrow": false,
+                    "text": "regr_market",
+                    "x": 0.58,
+                    "xanchor": "left",
+                    "xref": "paper",
+                    "y": 0.15,
+                    "yanchor": "bottom",
+                    "yref": "paper"
+                },
+                {
+                    "align": "left",
+                    "font": { "color": "white", "size": 10.0 },
+                    "opacity": 1,
+                    "showarrow": false,
+                    "text": "log_regr_market",
+                    "x": 0.58,
+                    "xanchor": "left",
+                    "xref": "paper",
+                    "y": 0.10,
+                    "yanchor": "bottom",
+                    "yref": "paper"
+                },
+                {
+                    "align": "left",
+                    "font": { "color": "white", "size": 10.0 },
+                    "opacity": 1,
+                    "showarrow": false,
+                    "text": "k=0.025, asynth=113159.0",
+                    "x": 0.58,
+                    "xanchor": "left",
+                    "xref": "paper",
+                    "y": 0.04,
+                    "yanchor": "bottom",
+                    "yref": "paper"
+                }
             ],
             "showlegend": false,
             "font": { "color": "white" },

@@ -9,7 +9,7 @@ if (document.getElementById("marketVsCost")) {
             "hovermode": "closest",
             "width": 600,
             "margin": {
-                "b": 31, "l": 48, "pad": 0, "r": 38, "t": 34
+                "t": 30, "r": 15, "b": 40, "l": 0, "pad": 0
             },
             "template": plotly_template,
             "xaxis": {
@@ -58,6 +58,7 @@ if (document.getElementById("marketVsCost")) {
                 "anchor": "x",
                 "domain": [0.0, 1.0],
                 "dtick": 10000.0,
+                "tickformat": "~s", // `${\d}k`
                 "mirror": "ticks",
                 "range": [0.0, 124474.90],
                 "showgrid": true,
@@ -69,7 +70,7 @@ if (document.getElementById("marketVsCost")) {
                 "type": "linear",
                 "zeroline": false,
                 "title": {
-                    "text": "Market value (\u20ac)",
+                    "text": "Market value (\u20ac)", // €
                     "font": { "color": "#000000", "size": 10.0 }
                 },
                 "gridcolor": "rgba(255,255,255,0.5)"

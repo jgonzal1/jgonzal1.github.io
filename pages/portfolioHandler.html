@@ -1,6 +1,15 @@
 <html>
   <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="private/credentials.js"></script>
+  <script type="text/javascript">
+    window.PlotlyConfig={MathJaxConfig:'local'};
+  </script>
+  <script src="../libs/plotly-4.3.1.min.js" defer></script>
+  <script src="../data/js/plotly_template.js" defer></script>
+  <script src="../data/js/261126_market_vs_cost_scatters.ignore.js" defer></script>
+  <script src="../data/js/261126_twror_fin_inv_scatters.ignore.js" defer></script>
+  <script src="../data/js/261130_twror_all_scatters.ignore.js" defer></script>
   <script>
     const tickers = {
       "MSCI World": {
@@ -24,12 +33,60 @@
         "name": "MAN GLG Global Inv Grade Opp I H"
       }
     };
-    const symbols = "0P0001CLDK.F,0P0001QSV5.F,0P00012I6A.F,0P0001NT8V.F";
-    fetch(
-      `https://api.marketstack.com/v1/eod?access_key=${
-      globalThis.marketstack_api_key
-      }&symbols=${symbols}&limit=7`
-    );
+    function getTickerData(ticker) {
+      return fetch(
+        `https://api.marketstack.com/v2/tickers/${
+          ticker
+        }/eod?access_key=${globalThis.marketstack_api_key}&limit=7`
+      ).then(async response => {
+        const data = await response.json();
+        if (!response.ok) {
+          // Log the specific error message returned by MarketStack
+          console.error(
+            "API Error:", data.error?.message || response.statusText
+          );
+          return;
+        }
+        console.table("Data:", data["data"]["eod"]);
+      }).catch(err => console.error("Fetch Error:", err));
+    }
+    // const msciWorldData = getTickerData(tickers["MSCI World"]["ticker"]);
   </script>
   </head>
+  <body>
+    <div id="portfolioPlaceholder" class=
+      "bordered d-ib flex-container-2 fc2-parent hw-800-600"
+    >
+      <!--<button
+        style="position:absolute;top:10px;right:10px;" onclick="invertImgs()"
+      >Invert colors</button>
+      flex: 2
+      -->
+      <div id="marketVsCost" class="plotly-graph-div"
+        style="height:288px; width:600px;" scrolling="no"></div>
+      <div id="twrrFinInv" class="plotly-graph-div"
+        style="height:288px; width:600px;" scrolling="no"></div>
+      <div id="twrrAllInvs" class="plotly-graph-div"
+        style="height:288px; width:600px;" scrolling="no"></div>
+      <div class="wh-300-200" id="passIncTwrors">
+        <img src="../public/3💰_261126_diffs_growth_by_isin.ignore.png"
+          alt="TWRoR passive income">
+      </div>
+      <div class="wh-300-200" id="meanExpByCatMo">
+        <img src="../public/3💰_261030_expenses_by_category.ignore.png"
+          alt="Mean expenses by category">
+      </div>      
+      <div class="wh-300-200" id="assetsOverTime">
+        <img src="../public/3💰_270630_assets.ignore.png"
+          alt="Assets over time">
+      </div>      
+      <div class="wh-300-200" id="assetsLastMoPie">
+        <img src="../public/3💰_261031_assets_last_month.ignore.png"
+          alt="Assets last month">
+      </div>
+    </div>
+    <script src="../assets/plotly_graphs/marketVsCost.js" defer></script>
+    <script src="../assets/plotly_graphs/twrrInteractive.js" defer></script>
+    <script src="../assets/plotly_graphs/twrrAllInvs.js" defer></script>
+  </body>
 </html>

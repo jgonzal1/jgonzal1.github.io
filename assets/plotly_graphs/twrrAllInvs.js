@@ -9,9 +9,8 @@ if (document.getElementById("twrrAllInvs")) {
             "hovermode": "closest",
             "width": 600,
             "margin": {
-                "b": 31, "l": 48, "pad": 0, "r": 38, "t": 34
+                "t": 30, "r": 15, "b": 0, "l": 0, "pad": 0
             },
-            "tickangle": 45,
             "template": plotly_template,
             "xaxis": {
                 "anchor": "y",
@@ -23,6 +22,7 @@ if (document.getElementById("twrrAllInvs")) {
                 "showline": true,
                 "side": "bottom",
                 "tickfont": { "size": 10.0 },
+                "tickangle": 45,
                 "ticks": "inside",
                 "type": "date",
                 "zeroline": false,
@@ -69,6 +69,7 @@ if (document.getElementById("twrrAllInvs")) {
                 "tick0": 0,
                 "tickfont": { "size": 10.0 },
                 "ticks": "inside",
+                "ticksuffix": "%",
                 "type": "linear",
                 "zeroline": false,
                 "title": {
